@@ -92,29 +92,6 @@ Learning Outcomes
 * Form handling
 * User input validation
 
-⸻
-
-Folder Structure
-
-project-folder/
-│
-├── portfolio-website/
-│   ├── index.html
-│   └── style.css
-│
-├── landing-page/
-│   ├── index.html
-│   └── style.css
-│
-├── temperature-converter/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-└── README.md
-
-⸻
-
 Author
 
 Arjun Gohil
